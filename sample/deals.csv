@@ -1,0 +1,6 @@
+Deal Unique Id,From Currency ISO Code,To Currency ISO Code,Deal timestamp,Deal Amount in ordering currency
+D001,USD,EUR,2025-01-01T10:15:30,1000.50
+D002,EUR,USD,2025-01-02 12:00:00,2500
+D003,GBP,JPY,2025/01/03 08:30:00,150.123456
+D002,EUR,USD,2025-01-02 12:00:00,2500  # duplicate unique id should be skipped
+BADROW,MISSING,FIELDS,2025-01-02,not-a-number
